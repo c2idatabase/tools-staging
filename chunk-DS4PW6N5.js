@@ -1,0 +1,1 @@
+var _=(window.__APP_CONFIG__?.apiUrl??"http://localhost:3000").replace(/\/+$/,""),o=(window.__APP_CONFIG__?.env??"production").toLowerCase(),t=o==="staging",n=(window.__APP_CONFIG__?.commit??"").toLowerCase(),e=o==="production"?"":`-${o}`;export{_ as a,t as b,n as c,e as d};
